@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "archive_path": "releases/1.0.2/Danny一键拆剧Skill.zip",
-  "sha256": "f3937f2fdef9c9854d2796a745ca92fd57acf60088060135b00ba12f54564911",
-  "notes": "更新换皮分析报告规范，新增阶段关系状态、关系推进与阻力、甜虐节奏，以及主角变化。"
+  "version": "1.0.3",
+  "archive_path": "releases/1.0.3/Danny一键拆剧Skill.zip",
+  "sha256": "9aad1b09ae700511017bd00c33c8663b940c3ae364e6579ee5c93027e8289320",
+  "notes": "换皮报告更新第 4 节骨架用法和第 8 节判断口径，无可确认的问题时写“无”。"
 }
