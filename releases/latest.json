@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "archive_path": "releases/1.0.3/Danny一键拆剧Skill.zip",
-  "sha256": "9aad1b09ae700511017bd00c33c8663b940c3ae364e6579ee5c93027e8289320",
-  "notes": "换皮报告更新第 4 节骨架用法和第 8 节判断口径，无可确认的问题时写“无”。"
+  "version": "1.0.4",
+  "archive_path": "releases/1.0.4/Danny一键拆剧Skill.zip",
+  "sha256": "e7721a56504d1ed744eb8cc718310b76d8f9cbf70bbf18867e1a36710f0bef8a",
+  "notes": "更新女频短剧换皮分析报告。新增全剧链路、最大兑现及分阶段钩子与情绪节拍，调整人物和硬伤的写法，报告上限提高至 10000 字。"
 }
